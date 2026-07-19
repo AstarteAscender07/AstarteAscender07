@@ -2,6 +2,9 @@
 
 Welcome to my corner of GitHub. I'm a programmer focused on low-level systems, engine development, and visual arts.
 
+> "The sense of accomplishment you get when your SQL query runs just right is nothing compared to what you feel the first time you get raytraced reflections right."  
+> — *Gabriel Gambetta*
+
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTc2MmNjNmE5Mzg3MmExMmY3MmE1MDk4Y2ZkYjVkMzQxNzFlMmUwOSZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/OpYV9MBONnQQw/giphy.gif" width="600" alt="Evangelion Rei Ayanami"/>
 </p>
@@ -26,7 +29,7 @@ Here is where my focus lies when it comes to the codebase:
 | **Rust** | 🚀 Not Yet Started (Future Goal) | Systems architecture |
 
 ---
-
+ 
 ## 🎨 Creative Interests, Travel & Hobbies
 * **Astrophotography & Sceneries:** Big passion for traveling to new places and taking high-quality photos of beautiful landscapes, clear skies, and open sceneries.
 * **Space & Physics:** Deeply fascinated by astrophysics, celestial bodies, and learning how the physical universe operates.
