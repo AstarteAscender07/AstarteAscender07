@@ -5,6 +5,8 @@ Welcome to my corner of GitHub. I'm a programmer focused on low-level systems, e
 > "The sense of accomplishment you get when your SQL query runs just right is nothing compared to what you feel the first time you get raytraced reflections right."  
 > — *Gabriel Gambetta*
 
+This is the Reason Why i got into Computer Graphics Field it is Niche and Amazing Forces me to Learn Math , Physics :)
+
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTc2MmNjNmE5Mzg3MmExMmY3MmE1MDk4Y2ZkYjVkMzQxNzFlMmUwOSZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/OpYV9MBONnQQw/giphy.gif" width="600" alt="Evangelion Rei Ayanami"/>
 </p>
