@@ -26,13 +26,13 @@ Here is where my focus lies when it comes to the codebase:
 
 | Language | Status / Comfort Level | Interest Area |
 | :--- | :--- | :--- |
-| **C++** | ⏳ Actively Learning / Core Focus | Engine Level & Graphics Development |
-| **C** | 🛠️ Basics Established | Low-level logic foundations |
-| **Rust** | 🚀 Not Yet Started (Future Goal) | Systems architecture |
-
+| **C++** |  Actively Learning / Core Focus | Engine Level & Graphics Development |
+| **C** |  Basics Established | Low-level logic foundations |
+| **Rust** |  Not Yet Started (Future Goal) | Systems architecture |
+| **Assembly** | Not Yet Started | For Fun |
 ---
  
-## 🎨 Creative Interests, Travel & Hobbies
+##  Creative Interests, Travel & Hobbies
 * **Astrophotography & Sceneries:** Big passion for traveling to new places and taking high-quality photos of beautiful landscapes, clear skies, and open sceneries.
 * **Space & Physics:** Deeply fascinated by astrophysics, celestial bodies, and learning how the physical universe operates.
 * **Media Archetypes:** Massive appreciation for complex storytelling, psychological narrative arcs, atmospheric anime, and specific character archetypes like *Kuudere* (e.g., Rei Ayanami).
