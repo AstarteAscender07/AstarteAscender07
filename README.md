@@ -29,7 +29,7 @@ Here is where my focus lies when it comes to the codebase:
 | **C++** |  Actively Learning / Core Focus | Engine Level & Graphics Development |
 | **C** |  Basics Established | Low-level logic foundations |
 | **Rust** |  Not Yet Started (Future Goal) | Systems architecture |
-| **Assembly** | Not Yet Started | For Fun |
+| **Assembly** | Not Yet Started | Wanna Learn it to Understand More Low Level things |
 ---
  
 ##  Creative Interests, Travel & Hobbies
